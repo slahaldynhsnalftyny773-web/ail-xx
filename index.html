@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="C:\Users\Admin\Desktop\1777758764766.png">
+    <title>ستور إكس | StoreX - متجر إلكتروني حديث</title>
+    <!-- خطوط جوجل (Tajawal & Cairo) -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- ملفات التنسيق -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- خلفية حيوية (Dynamic Background) -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- شريط التنقل (Navbar) -->
+    <header class="navbar glass">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-store"></i> ستور<span>إكس</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home" class="active">الرئيسية</a>
+                <a href="#shop">المتجر</a>
+                <a href="#faq">الأسئلة الشائعة</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="تغيير المظهر">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="cart-icon" id="cart-icon">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <button class="menu-toggle" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- محتوى الصفحة -->
+    <main>
+        <!-- قسم البطل (Hero Section) -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="glow-text">اكتشف أحدث المنتجات بأسعار لا تقبل المنافسة</h1>
+                    <p>متجر ستور إكس يقدم لك تجربة تسوق فريدة مع تشكيلة واسعة من الأجهزة الإلكترونية، الملابس، والمزيد.
+                        جودة عالية وتوصيل سريع.</p>
+                    <div class="hero-buttons">
+                        <a href="#shop" class="btn btn-primary">تسوق الآن <i class="fa-solid fa-arrow-left"></i></a>
+                        <a href="#features" class="btn btn-outline">اكتشف المزيد</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-image.jpg" alt="عروض المتجر" class="hero-img glass"
+                        style="width: 100%; max-width: 500px; border-radius: 20px; object-fit: cover; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                </div>
+            </div>
+        </section>
+
+        <!-- المميزات (Features) -->
+        <section id="features" class="features">
+            <div class="container features-container">
+                <div class="feature-card glass-card">
+                    <div class="feature-icon"><img src="images/fast_shipping.png" alt="شحن سريع"
+                            style="width: 60px; height: 60px; object-fit: contain;"></div>
+                    <h3>شحن سريع</h3>
+                    <p>توصيل لجميع المناطق في وقت قياسي.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon"><img src="images/secure_payment.png" alt="دفع آمن"
+                            style="width: 60px; height: 60px; object-fit: contain;"></div>
+                    <h3>دفع آمن</h3>
+                    <p>بوابات دفع مشفرة وآمنة 100%.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon"><img src="images/free_return.png" alt="استرجاع مجاني"
+                            style="width: 60px; height: 60px; object-fit: contain;"></div>
+                    <h3>استرجاع مجاني</h3>
+                    <p>استرجاع سهل خلال 14 يوماً من الشراء.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon"><img src="images/customer_support.png" alt="دعم 24/7"
+                            style="width: 60px; height: 60px; object-fit: contain;"></div>
+                    <h3>دعم 24/7</h3>
+                    <p>فريقنا جاهز لخدمتك على مدار الساعة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم عرض فيديو يوتيوب -->
+        <section id="promo-video" class="promo-video">
+            <div class="container">
+                <div class="section-header">
+                    <h2>فيديو تعريفي</h2>
+                    <p>تعرف أكثر على جودة منتجاتنا وخدماتنا من خلال هذا المقطع</p>
+                </div>
+                <div class="video-wrapper glass-card" style="padding: 10px;">
+                    <iframe width="100%" height="500" src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen style="border-radius: 15px;"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المتجر (Shop Section) -->
+        <section id="shop" class="shop">
+            <div class="container">
+                <div class="section-header">
+                    <h2>تسوق منتجاتنا</h2>
+                    <p>تصفح أحدث المنتجات المضافة للمتجر</p>
+                </div>
+
+                <div class="shop-controls">
+                    <div class="search-bar">
+                        <input type="text" id="search-input" placeholder="ابحث عن منتج...">
+                        <i class="fa-solid fa-search"></i>
+                    </div>
+                    <div class="category-filters" id="category-filters">
+                        <button class="filter-btn active" data-filter="all">الكل</button>
+                        <button class="filter-btn" data-filter="electronics">إلكترونيات</button>
+                        <button class="filter-btn" data-filter="clothing">ملابس</button>
+                        <button class="filter-btn" data-filter="accessories">إكسسوارات</button>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="products-grid">
+                    <!-- سيتم حقن المنتجات هنا عبر JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الأسئلة الشائعة (FAQ) -->
+        <section id="faq" class="faq">
+            <div class="container">
+                <div class="section-header">
+                    <h2>الأسئلة الشائعة</h2>
+                    <p>كل ما تحتاج معرفته عن خدماتنا</p>
+                </div>
+                <div class="faq-accordion glass-card">
+                    <div class="faq-item">
+                        <button class="faq-question">ما هي طرق الدفع المتاحة؟ <i
+                                class="fa-solid fa-chevron-down"></i></button>
+                        <div class="faq-answer">
+                            <p>نقبل الدفع عبر البطاقات الائتمانية (فيزا، ماستركارد)، الدفع عند الاستلام، والتحويل
+                                البنكي.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">كم يستغرق التوصيل؟ <i
+                                class="fa-solid fa-chevron-down"></i></button>
+                        <div class="faq-answer">
+                            <p>يستغرق التوصيل عادةً من يوم إلى ثلاثة أيام عمل داخل المدن الرئيسية، وقد يستغرق وقتاً أطول
+                                بقليل للمناطق النائية.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">هل يمكنني استرجاع المنتج إذا لم يعجبني؟ <i
+                                class="fa-solid fa-chevron-down"></i></button>
+                        <div class="faq-answer">
+                            <p>نعم، يمكنك استرجاع المنتج خلال 14 يوماً من تاريخ الاستلام بشرط أن يكون بحالته الأصلية
+                                ومغلفاً.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التواصل (Contact) -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>تواصل معنا</h2>
+                    <p>نحن هنا لمساعدتك والإجابة على استفساراتك</p>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info glass-card">
+                        <div style="text-align: center; margin-bottom: 20px;">
+                            <img src="images/contact_us.png" alt="تواصل معنا"
+                                style="width: 80px; height: 80px; object-fit: contain;">
+                        </div>
+                        <h3>معلومات الاتصال</h3>
+                        <p>لا تتردد في التواصل معنا عبر قناتنا اليمنية:</p>
+                        <ul class="info-list">
+                            <li>
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:770056351" dir="ltr"
+                                    style="color: inherit; text-decoration: none; transition: color 0.3s;"
+                                    onmouseover="this.style.color='var(--primary-color)'"
+                                    onmouseout="this.style.color='inherit'">770056351</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="mailto:slahaldynhsnalftyny773@gmail.com"
+                                    style="color: inherit; text-decoration: none; word-break: break-all; transition: color 0.3s;"
+                                    onmouseover="this.style.color='var(--primary-color)'"
+                                    onmouseout="this.style.color='inherit'">slahaldynhsnalftyny773@gmail.com</a>
+                            </li>
+                        </ul>
+                        <div class="social-links">
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact-form glass-card" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">الاسم الكريم</label>
+                            <input type="text" id="name" required placeholder="أدخل اسمك">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" required placeholder="أدخل بريدك الإلكتروني">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" rows="4" required placeholder="اكتب استفسارك هنا..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر (Footer) -->
+    <footer class="footer glass">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo"><i class="fa-solid fa-store"></i> ستور<span>إكس</span></a>
+                    <p>وجهتك الأولى للتسوق الإلكتروني الآمن والسريع. نقدم أفضل المنتجات بأفضل الأسعار.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#shop">المتجر</a></li>
+                        <li><a href="#faq">الأسئلة الشائعة</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>اشترك في نشرتنا</h3>
+                    <p>احصل على أحدث العروض والخصومات مباشرة في بريدك.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="البريد الإلكتروني" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ستور إكس (StoreX). جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- سلة المشتريات الجانبية (Cart Sidebar) -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar glass" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-shopping-cart"></i> سلة المشتريات</h3>
+            <button class="close-cart" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- المنتجات في السلة ستظهر هنا -->
+            <div class="empty-cart-msg">السلة فارغة حالياً</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>المجموع:</span>
+                <span id="cart-total-price">0.00 ر.س</span>
+            </div>
+            <button class="btn btn-primary w-100" id="checkout-btn">إتمام الطلب</button>
+        </div>
+    </div>
+
+    <!-- رسائل التنبيه (Toast Notifications) -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- شريط إعلان فيديو ثابت في الأسفل -->
+    <div id="video-ad-banner" class="video-ad-banner glass">
+        <button class="close-ad-btn" onclick="document.getElementById('video-ad-banner').style.display='none'"><i
+                class="fa-solid fa-xmark"></i></button>
+        <div class="video-container">
+            <video id="ad-video" autoplay muted playsinline>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+        </div>
+        <div class="ad-content">
+            <h4>عرض خاص لفترة محدودة!</h4>
+            <p>احصل على خصم 20% على جميع المنتجات.</p>
+            <a href="#shop" class="btn btn-primary" style="padding: 5px 15px; font-size: 0.9rem; margin-top: 5px;">تسوق
+                الآن</a>
+        </div>
+    </div>
+
+    <!-- سكربتات -->
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
